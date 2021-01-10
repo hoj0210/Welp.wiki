@@ -55,7 +55,7 @@
 | `created_at` | string   | not null              |
 | `updated_at` | string   | not null              |
 
-*category has many businesses
+* category has many businesses
 
 ## `business_categories_join`
 | Column Name   | DataType | Info                  |
