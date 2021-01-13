@@ -23,3 +23,4 @@
 * `DELETE /api/reviews/:id` - deletes the review, only accessible to the user who created it
 
  
+[note to PM: I'm not quite sure if I am setting these routes correctly, because I feel like when a review gets rendered on the business page, the routing needs to be nested too.]
