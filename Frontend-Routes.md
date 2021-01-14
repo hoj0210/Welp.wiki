@@ -1,0 +1,28 @@
+* `/`
+    - `Homepage` 
+* `/login`
+    - `SessionForm`
+* `/signup`
+    - `SessionForm`
+* `/index`
+    - `BusinessesIndex`
+        * `Map`
+        * `BusinessesIndexItem`
+* `/businesses/:id`
+    - `BusinessComponent` 
+        * `LocationHour`
+            - `Map`
+            - `Hours`
+        * `Photos` [note to PM, I am not sure what component I need to create for the title page of each business.]
+        * `PopularDishesIndex`
+            - `PopularDishesItem`
+        * `ReviewsIndex`
+            - `ReviewsIndexItem`
+* `/reviews/new`
+    - `ReviewForm`
+* `/reviews/:reviewId`
+    - `ShowReviewForm`
+* `/reviews/:reviewId/edit`
+    - `EditReviewForm`
+* `/reviews/:reivewId/delete`
+    - `DeleteReviewForm`
