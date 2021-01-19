@@ -8,7 +8,7 @@ Welp is a Yelp clone that creates a platform for businesses and users to interac
 * user can able to logout
 * user can demo-login
 * user cannot interact with certain features of the website without logging in
-     * user can view businesses index page and business show page without logging in
+     * user can view businesses index page(search landing) and business show page without logging in
      * user cannot create, edit, or delete a review without logging in
 
 ### 3. Business Page (1/21/21 1 Day)
