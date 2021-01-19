@@ -9,10 +9,10 @@
 | `email`           | string   | not null, indexed, unique |
 | `zip_code`        | integer  | not null                  |
 | `birthday`        | date     |                           |
-| `created_at`      | string   | not null                  |
-| `updated_at`      | string   | not null                  |
+| `created_at`      | datetime | not null                  |
+| `updated_at`      | datetime | not null                  |
 
-* users will have many reviews
+* users have many reviews
 
 ## `businesses`
 | Column Name       | DataType | Info                  |
@@ -25,10 +25,12 @@
 | `zip_code`        | integer  | not null              |
 | `hours_operation` | string   | not null              |
 | `phone_num`       | integer  | not null              |
-| `website`         | string   | not null              |
+| `website`         | string   |                       |
 | `price_range`     | integer  | not null              |
-| `created_at`      | string   | not null              |
-| `updated_at`      | string   | not null              |
+| `longitude`       | float    | not null, indexed     |
+| `latitude`        | float    | not null              |
+| `created_at`      | datetime | not null              |
+| `updated_at`      | datetime | not null              |
 
 * business has many reviews
 * business has many categories
@@ -39,10 +41,10 @@
 | `id`          | integer  | not null, primary key |
 | `rating`      | integer  | not null              |
 | `message`     | text     | not null              |
-| `user_id`     | integer  | not null, foreign key |
-| `business_id` | integer  | not null, foreign key |
-| `created_at`  | string   | not null              |
-| `updated_at`  | string   | not null              |
+| `user_id`     | integer  | not null, indexed, foreign key |
+| `business_id` | integer  | not null, indexed, foreign key |
+| `created_at`  | datetime   | not null              |
+| `updated_at`  | datetime   | not null              |
 
 * reviews belong to a user
 * reviews belong to a business
@@ -52,19 +54,19 @@
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
 | `name`       | string   | not null, unique      |
-| `created_at` | string   | not null              |
-| `updated_at` | string   | not null              |
+| `created_at` | datetime   | not null              |
+| `updated_at` | datetime   | not null              |
 
 * category has many businesses
 
-## `business_categories_join`
+## `business_categories`
 | Column Name   | DataType | Info                  |
 |---------------|----------|-----------------------|
 | `id`          | integer  | not null, primary key |
-| `category_id` | integer  | not null, foreign key |
-| `business_id` | integer  | not null, foreign key |
-| `created_at`  | string   | not null              |
-| `updated_at`  | string   | not null              |
+| `category_id` | integer  | not null, indexed, foreign key |
+| `business_id` | integer  | not null, indexed, foreign key |
+| `created_at`  | datetime   | not null              |
+| `updated_at`  | datetime   | not null              |
 
-* join table will belong to a business
-* join table will belong to a category
+* join table belongs to a business
+* join table belongs to a category
