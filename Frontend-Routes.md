@@ -24,5 +24,3 @@
     - `ShowReviewForm`
 * `/reviews/:reviewId/edit`
     - `EditReviewForm`
-* `/reviews/:reivewId/delete`
-    - `DeleteReviewForm`
