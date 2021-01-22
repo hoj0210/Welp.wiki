@@ -23,12 +23,13 @@
 | `state`           | string   | not null              |
 | `city`            | string   | not null              |
 | `zip_code`        | integer  | not null              |
-| `hours_operation` | string   | not null              |
-| `phone_num`       | integer  | not null              |
+| `open`            | datetime | not null              |
+| `close`           | datetime | not null              |
+| `phone_num`       | string   | not null              |
 | `website`         | string   |                       |
-| `price_range`     | integer  | not null              |
+| `price_range`     | string   | not null              |
 | `longitude`       | float    | not null, indexed     |
-| `latitude`        | float    | not null              |
+| `latitude`        | float    | not null, indexed     |
 | `created_at`      | datetime | not null              |
 | `updated_at`      | datetime | not null              |
 
