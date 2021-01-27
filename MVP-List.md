@@ -21,6 +21,7 @@ Welp is a Yelp clone that creates a platform for businesses and users to interac
      * (category has many restaurants)
 
 ### 5. Map (1/25/21 2 Days)
+* Search landing page displays the map
 * Each business page displays the map
 * Each business page pins the location on the map according to the longitude and latitude
 
