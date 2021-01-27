@@ -12,7 +12,7 @@
 | `created_at`      | datetime | not null                  |
 | `updated_at`      | datetime | not null                  |
 
-* users have many reviews
+* user has many reviews
 
 ## `businesses`
 | Column Name       | DataType | Info                  |
@@ -33,6 +33,7 @@
 | `created_at`      | datetime | not null              |
 | `updated_at`      | datetime | not null              |
 
+Question to PM: still having issues with understanding hours of operation... I'm thinking about having a separate table for the hours of operation, that will belong to each business? 
 * business has many reviews
 * business has many categories
 
@@ -47,8 +48,8 @@
 | `created_at`  | datetime   | not null              |
 | `updated_at`  | datetime   | not null              |
 
-* reviews belong to a user
-* reviews belong to a business
+* review belongs to a user
+* review belongs to a business
 
 ## `categories`
 | Column Name  | DataType | Info                  |
